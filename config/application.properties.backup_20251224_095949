@@ -1,0 +1,29 @@
+#DB DEV
+quarkus.datasource.db-kind=postgresql
+quarkus.datasource.username=poker
+quarkus.datasource.password=poker321
+quarkus.datasource.metrics.enabled=true
+quarkus.datasource.jdbc.initial-size=1
+quarkus.datasource.jdbc.min-size=0
+quarkus.datasource.jdbc.max-size=20
+quarkus.datasource.jdbc.enable-metrics=true
+quarkus.datasource.jdbc.validation-query-sql=SELECT 1
+quarkus.datasource.jdbc.background-validation-interval=30
+quarkus.datasource.jdbc.url=jdbc:postgresql://127.0.0.1:5432/poker
+quarkus.redis.hosts=redis://127.0.0.1:6379
+quarkus.redis.timeout=5s
+quarkus.redis.password=
+
+# Security
+quarkus.http.auth.proactive=false
+smallrye.jwt.sign.key.location=config/privateKey.pem
+
+# Expose health endpoint at /health instead of /q/health 
+quarkus.smallrye-health.root-path=/health
+
+
+
+
+
+
+
