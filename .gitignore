@@ -45,3 +45,4 @@ nb-configuration.xml
 .certs/
 
 config/application.propertiespokerdb.sql
+*.sql
